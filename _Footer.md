@@ -1,1 +1,1 @@
-Authors Fatih Ünal, Johanna Nagel, Vito Völker
+Authors: Fatih Ünal, Johanna Nagel, Vito Völker

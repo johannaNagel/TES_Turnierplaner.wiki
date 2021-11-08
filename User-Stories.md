@@ -11,8 +11,11 @@ Sch
 User Story von Organisator Olga:
 
 > **Profil erstellen:** Olga hat noch kein Profil und möchte sich gerne registrieren 
+
 > **Anmelden:** Olga hat schon ein Profil erstellt und möchte sich mit ihren Account  anmelden
+
 > **Turnier erstellen:** Organisator Olga möchte ein Tennis-Turnier erstellen.
+
 > **Nutzer hinzufügen per Registration:** Olga kann Helena als  Nutzer hinzufügen, in dem sie Helena registriert.
 > **Nutzer hinzufügen per Link:** Olga kann ein Turnierlink verschicken, sodass Sebastian sich registrieren kann.
 > **Nutzer hinzufügen per QR Code:** Olga verschickt ein QR Code, damit der Nutzer Anton sich registrieren /anmelden kann.

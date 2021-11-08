@@ -9,6 +9,12 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 ### Schiedsrichter Sebastian:
 
 
+### Admin Anton:
+Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben.
+
+
+
+
 # User Stories von User Helena Handball
 
 **App Anmeldung:** Helena hat kein Profil und registriert sich bei Start der App.

@@ -9,7 +9,7 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 ### Schiedsrichter Sebastian:
 
 
-# User Story von User Helena Handball
+# User Stories von User Helena Handball
 
 **App Anmeldung:** Helena hat kein Profil und registriert sich bei Start der App.
 
@@ -22,7 +22,7 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 **Turnier Statistik:** Helena schaut sich am Ende des Turniers an wie hoch die Gewinnrate ihres Teams war. 
 
 
-# User Story von Organisator Olga
+# User Stories von Organisator Olga
 
  **Profil erstellen:** Olga hat noch kein Profil und möchte sich gerne registrieren 
 

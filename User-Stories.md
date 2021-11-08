@@ -10,7 +10,7 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 
 
 ### Admin Anton:
-Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben.
+Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben. Darüber hinaus kann Anton als einzige Rolle die Organisator Rolle im Turnier neu vergeben. 
 
 
 

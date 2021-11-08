@@ -13,8 +13,6 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben. Darüber hinaus kann Anton als einzige Rolle die Organisator Rolle im Turnier neu vergeben. 
 
 
-
-
 # User Stories von User Helena Handball
 
 **App Anmeldung:** Helena hat kein Profil und registriert sich bei Start der App.
@@ -84,3 +82,7 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
  gleiche Gruppen und Teilnehmer handelt.
 
  **Teilnehmer hat seine Zugangsdaten verloren:** Olga gibt Helena ihr Zugangsdaten, da sie diese verloren hat.
+
+# User Stories von Admin Anton
+
+**App Anmeldung als Admin:** Anton meldet sich als Admin über eine vorgefertigten Admin Account an. 

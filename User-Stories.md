@@ -1,7 +1,7 @@
 # Rollen
 
 ### User Helena Handball: 
-Helena Handball möchte ein User der App sein. Sie will sich anmelden können um an einem Turnier teilzunehmen welches von ihrer Freundin erstellt wurde. Sie kann als User auch die Turnier Übersicht und die Spielstatistiken anschauen. 
+Helena Handball möchte ein User der App sein. Sie will sich anmelden können um an einem Turnier teilzunehmen welches von ihrer Freundin erstellt wurde. Sie möchte auch in der Lage sein einem Team beizutreten. Sie kann als User auch die Turnier Übersicht und die Spielstatistiken anschauen. 
 
 ###  Organisator Olga:
 Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie erstellt ein Turnier, entscheidet welche Turnierform verwendet wird, versendet Anmeldelinks, kann Nutzern Rollen zuweisen, kann gezahlte Startgebühren kontrollieren und eintragen. Ebenfalls kann Olga die Ergebnisse der Partien eintragen und aktualisieren. Olga hat auch auf Zugriff auf die Profile der Nutzer und kann diese Anmeldedaten bei Verlust den Nutzern wieder zur Verfügung stellen. Sobald das Turnier zu Ende ist, ist Olga dazu ermächtigt das Turnier zu löschen.
@@ -16,6 +16,8 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 **Turnier beitreten QR:** Helena bekommt ein QR-Code von ihrer Freundin gezeigt den sie scannt um dem Handball Turnier beizutreten.
 
 **Turnier beitreten Link:** Helena bekommt ein Link von ihrer Freundin gezeigt den sie scannt um dem Handball Turnier beizutreten.
+
+**Turnier beitreten Link:** Helena wird vom Organisator einem Team zugeteilt.
 
 **Turnier Übersicht:** Helena öffnet in der App die Turnierübersicht und schaut sich die Ergebnisse des letzten Spiels an.
 

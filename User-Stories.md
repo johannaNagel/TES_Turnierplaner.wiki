@@ -4,6 +4,7 @@
 TEST 
 
 ###  Organisator Olga:
+Olga ist die Organisatorin eines Tennis-Turniers mit 10 Teams a 5 Spielern. Sie erstellt ein Turnier, entscheidet welche Turnierform verwendet wird, versendet Anmeldelinks,kann Nutzern Rollen zuweisen, kann gezahlte Startgebühren kontrollieren und eintragen. Ebenfalls kann Olga die Ergebnisse der Partien eintragen und aktualisieren. Olga hat auch auf Zugriff auf die Profile der Nutzer und kann diese Anmeldedaten bei Verlust den Nutzern wieder zur Verfügung stellen. Sobald das Turnier zu Ende ist, ist Olga dazu ermächtigt das Turnier zu löschen.
 
 ### Schiedsrichter Sebastian:
 

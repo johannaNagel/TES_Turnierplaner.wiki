@@ -17,7 +17,7 @@ Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie e
 
 **Turnier beitreten Link:** Helena bekommt ein Link von ihrer Freundin gezeigt den sie scannt um dem Handball Turnier beizutreten.
 
-**Turnier beitreten Link:** Helena wird vom Organisator einem Team zugeteilt.
+**Team beitreten:** Helena wird vom Organisator einem Team zugeteilt.
 
 **Turnier Übersicht:** Helena öffnet in der App die Turnierübersicht und schaut sich die Ergebnisse des letzten Spiels an.
 

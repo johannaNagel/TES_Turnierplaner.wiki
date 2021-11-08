@@ -11,26 +11,26 @@ Sch
 User Story von Organisator Olga:
 
 > **Profil erstellen:** Olga hat noch kein Profil und möchte sich gerne registrieren 
-> Anmelden: Olga hat schon ein Profil erstellt und möchte sich mit ihren Account  anmelden
-> Turnier erstellen: Organisator Olga möchte ein Tennis-Turnier erstellen.
-> Nutzer hinzufügen per Registration: Olga kann Helena als  Nutzer hinzufügen, in dem sie Helena registriert.
-> Nutzer hinzufügen per Link: Olga kann ein Turnierlink verschicken, sodass Sebastian sich registrieren kann.
-> Nutzer hinzufügen per QR Code: Olga verschickt ein QR Code, damit der Nutzer Anton sich registrieren /anmelden kann.
-> Rollen zuweisen: Olga kann bereits registrierte Teilnehmer (Sebastian, Anton und Helena) und möchte denen eine Rolle zuweisen. Olga weist Sebastian, die Schiedsrichterrolle zu, Helena, die Teilnehmer/Nutzerrolle.
-> Als Spielteilnehmer teilnehmen: Olga möchte an dem Spiel als Spieler teilnehmen und verweist sich zusätzlich die Rolle des Nutzers
-> Als Schiedsrichter teilnehmen: Olga möchte an dem Turnier als Schiedsrichter teilnehmen und verweist sich selbst die Rolle des Schiedsrichters
-> Spielteilnehmer den Teams zuordnen: Olga weist Helena das Team „Sieger der Herzen“ zu. 
-> Anzahl der Teams beschränken: Olga beschränkt die Anzahl der Teams auf 10.
-> Mindestanzahl an Teams festlegen: Olga legt die Mindestanzahl der Teams auf 4 fest.
-> Anzahl der Teilnehmer einsehen: Olga kann einsehen, dass sich bisher 20 Spieler angemeldet haben.
-> Anzahl der Teams einsehen: Olga kann die einsehen, dass 5 Teams bisher angemeldet sind mit jeweils 4 Teilnehmern.
-> Auswahl des Turniermodus: Olga legt fest, dass es sich bei dem Turniermodus um eine Rundenturnier mit 3 Gruppen, mit jeweils 3-4 Teams, handelt.  
-> Zuordnung der Teams zu den Gruppen: _> automatisch generiert?????
-> Schiedsrichter Partien zuweisen: Olga weist Schiedsrichter Sebastian die Partie 1,4 und 6 zu.
-> Eintragung Turnierstartgebühr: Olga trägt in das System ein, dass Helena die Startgebühr gezahlt hat.
-> Kontrolle der Turnierstartgebühr: Olga überprüft, ob Helena die Turnierstartgebühr gezahlt hat, in dem sie es in ihrer App nachschaut. Helena hat die Turnierstartgebühr gezahlt.
-> Ergebnisse eintragen: Olga trägt das Ergebnis des 1. Spiels 5:0 für Sieger der Herzen in die App ein.
-> Ergebnisse aktualisieren: Olga aktualisiert die bisher eingetragenen Ergebnisse.
-> Turnier löschen: Olga hat das Turnier beendet und löscht nach einer Woche das Turnier aus dem System.
-> Gleiches Turnier nochmal erstellen: Olga hat bisher schon 2 Turniere erstellt und möchte ein Turnier wieder verwenden, da es sich dabei, um die gleiche Gruppen und Teilnehmer handelt.
-> Teilnehmer hat seine Zugangsdaten verloren: Olga gibt Helena ihr Zugangsdaten, da sie diese verloren hat.
+> **Anmelden:** Olga hat schon ein Profil erstellt und möchte sich mit ihren Account  anmelden
+> **Turnier erstellen:** Organisator Olga möchte ein Tennis-Turnier erstellen.
+> **Nutzer hinzufügen per Registration:** Olga kann Helena als  Nutzer hinzufügen, in dem sie Helena registriert.
+> **Nutzer hinzufügen per Link:** Olga kann ein Turnierlink verschicken, sodass Sebastian sich registrieren kann.
+> **Nutzer hinzufügen per QR Code:** Olga verschickt ein QR Code, damit der Nutzer Anton sich registrieren /anmelden kann.
+> **Rollen zuweisen:** Olga kann bereits registrierte Teilnehmer (Sebastian, Anton und Helena) und möchte denen eine Rolle zuweisen. Olga weist Sebastian, die Schiedsrichterrolle zu, Helena, die Teilnehmer/Nutzerrolle.
+> **Als Spielteilnehmer teilnehmen:** Olga möchte an dem Spiel als Spieler teilnehmen und verweist sich zusätzlich die Rolle des Nutzers
+> **Als Schiedsrichter teilnehmen:** Olga möchte an dem Turnier als Schiedsrichter teilnehmen und verweist sich selbst die Rolle des Schiedsrichters
+> **Spielteilnehmer den Teams zuordnen:** Olga weist Helena das Team „Sieger der Herzen“ zu. 
+> **Anzahl der Teams beschränken:** Olga beschränkt die Anzahl der Teams auf 10.
+> **Mindestanzahl an Teams festlegen:** Olga legt die Mindestanzahl der Teams auf 4 fest.
+> **Anzahl der Teilnehmer einsehen:** Olga kann einsehen, dass sich bisher 20 Spieler angemeldet haben.
+> **Anzahl der Teams einsehen:** Olga kann die einsehen, dass 5 Teams bisher angemeldet sind mit jeweils 4 Teilnehmern.
+> **Auswahl des Turniermodus:** Olga legt fest, dass es sich bei dem Turniermodus um eine Rundenturnier mit 3 Gruppen, mit jeweils 3-4 Teams, handelt.  
+> **Zuordnung der Teams zu den Gruppen:** _> automatisch generiert?????
+> **Schiedsrichter Partien zuweisen:** Olga weist Schiedsrichter Sebastian die Partie 1,4 und 6 zu.
+> **Eintragung Turnierstartgebühr:** Olga trägt in das System ein, dass Helena die Startgebühr gezahlt hat.
+> **Kontrolle der Turnierstartgebühr:** Olga überprüft, ob Helena die Turnierstartgebühr gezahlt hat, in dem sie es in ihrer App nachschaut. Helena hat die Turnierstartgebühr gezahlt.
+> **Ergebnisse eintragen:** Olga trägt das Ergebnis des 1. Spiels 5:0 für Sieger der Herzen in die App ein.
+> **Ergebnisse aktualisieren:** Olga aktualisiert die bisher eingetragenen Ergebnisse.
+> **Turnier löschen:** Olga hat das Turnier beendet und löscht nach einer Woche das Turnier aus dem System.
+> **Gleiches Turnier nochmal erstellen:** Olga hat bisher schon 2 Turniere erstellt und möchte ein Turnier wieder verwenden, da es sich dabei, um die gleiche Gruppen und Teilnehmer handelt.
+> **Teilnehmer hat seine Zugangsdaten verloren:** Olga gibt Helena ihr Zugangsdaten, da sie diese verloren hat.

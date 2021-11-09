@@ -27,8 +27,9 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 **Turnier Statistik:** Helena schaut sich am Ende des Turniers an wie hoch die Gewinnrate ihres Teams war. 
 
- **Turnier erstellen:** Helena möchte ein Handball Turnier für ihre Familie erstellen in diesem Turnier übernimmt sie die Organisator Rolle.
+**Turnier erstellen:** Helena möchte ein Handball Turnier für ihre Familie erstellen in diesem Turnier übernimmt sie die Organisator Rolle.
 
+**Zugangsdaten wiederherstellen:** Helena hat ihre Zugangsdaten vergessen und möchte diese wiederherstellen
 
 # User Stories von Organisator Olga
 
@@ -85,7 +86,11 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 # User Stories von Admin Anton
 
-**App Anmeldung als Admin:** Anton meldet sich als Admin über eine vorgefertigten Admin Account an. 
+**App Anmeldung als Admin:** Anton meldet sich als Admin über eine vorgefertigten Admin Account an.
+
+**Löschen von Nutzern:** Anton kann Nutzeraccounts löschen
+
+**Vergabe der Organisator Rolle:** Der aktuelle Organisator eines Turniers ist ausgefallen. Anton weist dem Turnier einen neuen Organisator zu
 
 # User Stories von Schiedsrichter Sebastian
 
@@ -93,10 +98,14 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 **In bestehendes Profil einloggen:** Sebastian hat bereits einen Schiedsrichter Account und möchte sich in diesen Einloggen.
 
-**Vergessene Zugangsdaten wiederherstellen:** Sebastian hat seine Zugangsdaten vergessen und möchte diese wiederherstellen.
+**Zugangsdaten wiederherstellen:** Sebastian hat seine Zugangsdaten vergessen und möchte diese wiederherstellen.
 
-**Einsehen welche Spiele ihm zugeordnet sind:** Sebastian möchte einsehen, welche Spiele ihm in Zukunft zugeteilt wurden.
+**Einsehen welche Spiele ihm zugeordnet sind:** Sebastian möchte einsehen, welche Spiele ihm in Zukunft zugeteilt wurden, um seine Pausen besser einzuplanen.
 
-**Das Ergebnis eines Spieles aktualisieren:** Sebastian möchte nach beenden eines Spieles, die Ergebnisse aktualisieren.
+**Das Ergebnis eines Spieles aktualisieren:** Sebastian möchte nach beenden eines Spieles, die Ergebnisse aktualisieren bzw. eintragen.
 
-**Das Ergebnis eines Spieles korrigieren:** Sebastian möchte nach ein falsch eingetragenes Ergebnis korrigieren.
+**Das Ergebnis eines Spieles korrigieren:** Sebastian ist ein Fehler unterlaufen, er hat ein Spielergebnis falsch eingetragen. Er möchte dieses Ergebnis im Nachhinein korrigieren.
+
+**Ein Spiel als abgebrochen melden:** Während eines Spieles ist es zu einem Notfall gekommen und ein Spieler musste reanimiert werden. Sebastian möchte in der App eintragen, dass das Spiel verschoben wurde. 
+
+**Den Grund eines Spielabbruchs melden:** Sebastian möchte den Grund, für den Abbruch des Spiels, eintragen können. 

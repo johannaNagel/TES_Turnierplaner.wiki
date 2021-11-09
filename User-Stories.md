@@ -7,7 +7,7 @@ Helena Handball möchte ein User der App sein. Sie will sich anmelden können um
 Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie erstellt ein Turnier, entscheidet welche Turnierform verwendet wird, versendet Anmeldelinks, kann Nutzern Rollen zuweisen, kann gezahlte Startgebühren kontrollieren und eintragen. Ebenfalls kann Olga die Ergebnisse der Partien eintragen und aktualisieren. Olga hat auch auf Zugriff auf die Profile der Nutzer und kann diese Anmeldedaten bei Verlust den Nutzern wieder zur Verfügung stellen. Sobald das Turnier zu Ende ist, ist Olga dazu ermächtigt das Turnier zu löschen.
 
 ### Schiedsrichter Sebastian:
-Sebastian ist ein Schiedsrichter. Er möchte sich in der App als Schiedsrichter anmelden können, um die Ergebnisse, derjenigen Spiele die er pfeift, eintragen zu können.
+Sebastian ist ein Schiedsrichter. Er möchte sich in der App als Schiedsrichter anmelden können, um die Ergebnisse, derjenigen Spiele eintragen zu können, die ihm zugeteilt wurden sind. 
 
 ### Admin Anton:
 Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben. Darüber hinaus kann Anton als einzige Rolle die Organisator Rolle im Turnier neu vergeben. 
@@ -86,3 +86,17 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 # User Stories von Admin Anton
 
 **App Anmeldung als Admin:** Anton meldet sich als Admin über eine vorgefertigten Admin Account an. 
+
+# User Stories von Schiedsrichter Sebastian
+
+**Profil erstellen:** Sebastian hat bis jetzt keinen Schiedsrichter Account und möchte sich einen neuen Account erstellen.
+
+**In bestehendes Profil einloggen:** Sebastian hat bereits einen Schiedsrichter Account und möchte sich in diesen Einloggen.
+
+**Vergessene Zugangsdaten wiederherstellen:** Sebastian hat seine Zugangsdaten vergessen und möchte diese wiederherstellen.
+
+**Einsehen welche Spiele ihm zugeordnet sind:** Sebastian möchte einsehen, welche Spiele ihm in Zukunft zugeteilt wurden.
+
+**Das Ergebnis eines Spieles aktualisieren:** Sebastian möchte nach beenden eines Spieles, die Ergebnisse aktualisieren.
+
+**Das Ergebnis eines Spieles korrigieren:** Sebastian möchte nach ein falsch eingetragenes Ergebnis korrigieren.

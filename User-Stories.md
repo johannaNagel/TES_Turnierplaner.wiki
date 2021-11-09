@@ -64,8 +64,6 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
  **Auswahl des Turniermodus:** Olga legt fest, dass es sich bei dem Turniermodus um eine Rundenturnier mit 3 Gruppen, mit jeweils 3-4 Teams, handelt.  
 
- **Zuordnung der Teams zu den Gruppen:** _> automatisch generiert?????
-
  **Schiedsrichter Partien zuweisen:** Olga weist Schiedsrichter Sebastian die Partie 1,4 und 6 zu.
 
  **Eintragung Turnierstartgebühr:** Olga trägt in das System ein, dass Helena die Startgebühr gezahlt hat.

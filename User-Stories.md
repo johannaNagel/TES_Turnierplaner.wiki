@@ -64,6 +64,8 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
  **Auswahl des Turniermodus:** Olga legt fest, dass es sich bei dem Turniermodus um eine Rundenturnier mit 3 Gruppen, mit jeweils 3-4 Teams, handelt.  
 
+Zuordnung der Teams zu den Gruppen: Olga kann das Team "Sieger der Herzen" zur Partiegruppe 1 zuordnen.
+
  **Schiedsrichter Partien zuweisen:** Olga weist Schiedsrichter Sebastian die Partie 1,4 und 6 zu.
 
  **Eintragung Turnierstartgebühr:** Olga trägt in das System ein, dass Helena die Startgebühr gezahlt hat.
@@ -79,8 +81,6 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
  **Gleiches Turnier nochmal erstellen:** Olga hat bisher schon 2 Turniere erstellt und möchte ein Turnier wieder verwenden, da es sich dabei, um die 
  gleiche Gruppen und Teilnehmer handelt.
-
- **Teilnehmer hat seine Zugangsdaten verloren:** Olga gibt Helena ihr Zugangsdaten, da sie diese verloren hat.
 
 # User Stories von Admin Anton
 

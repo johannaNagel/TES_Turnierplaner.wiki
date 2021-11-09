@@ -92,6 +92,8 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 **Vergabe der Organisator Rolle:** Der aktuelle Organisator eines Turniers ist ausgefallen. Anton weist dem Turnier einen neuen Organisator zu
 
+**Löschen eines Turniers:** Anton löscht ein Turnier aus dem System.
+
 # User Stories von Schiedsrichter Sebastian
 
 **Profil erstellen:** Sebastian hat bis jetzt keinen Schiedsrichter Account und möchte sich einen neuen Account erstellen.

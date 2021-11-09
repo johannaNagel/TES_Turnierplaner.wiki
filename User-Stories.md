@@ -7,7 +7,7 @@ Helena Handball möchte ein User der App sein. Sie will sich anmelden können um
 Olga ist die Organisatorin eines Tennis-Turniers mit 5 Teams a 4 Spielern. Sie erstellt ein Turnier, entscheidet welche Turnierform verwendet wird, versendet Anmeldelinks, kann Nutzern Rollen zuweisen, kann gezahlte Startgebühren kontrollieren und eintragen. Ebenfalls kann Olga die Ergebnisse der Partien eintragen und aktualisieren. Olga hat auch auf Zugriff auf die Profile der Nutzer und kann diese Anmeldedaten bei Verlust den Nutzern wieder zur Verfügung stellen. Sobald das Turnier zu Ende ist, ist Olga dazu ermächtigt das Turnier zu löschen.
 
 ### Schiedsrichter Sebastian:
-
+Sebastian ist ein Schiedsrichter. Er möchte sich in der App als Schiedsrichter anmelden können, um die Ergebnisse, derjenigen Spiele die er pfeift, eintragen zu können.
 
 ### Admin Anton:
 Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben für User ausführen. In Namen der User soll er die gleichen Funktionen eines Organisators in jedem erstellten Turnier haben. Darüber hinaus kann Anton als einzige Rolle die Organisator Rolle im Turnier neu vergeben. 

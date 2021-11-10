@@ -64,6 +64,9 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
  **Auswahl des Turniermodus:** Olga legt fest, dass es sich bei dem Turniermodus um eine Rundenturnier mit 3 Gruppen, mit jeweils 3-4 Teams, handelt.  
 
+ **Bearbeitung der Turniereinstellung:** Olga ist mit ihren Turniereinstellungen nicht zufrieden und ändert den Namen des Turniers zu "spaßiger 
+ Zeitvertereib während Corona" in den Einstellungen.
+
  **Zuordnung der Teams zu den Gruppen:** Olga kann das Team "Sieger der Herzen" zur Partiegruppe 1 zuordnen.
 
  **Schiedsrichter Partien zuweisen:** Olga weist Schiedsrichter Sebastian die Partie 1,4 und 6 zu.

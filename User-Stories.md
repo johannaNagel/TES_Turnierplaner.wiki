@@ -53,14 +53,18 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
  **Nutzer hinzufügen per QR Code:** Olga verschickt ein QR Code, damit der Nutzer Anton sich registrieren /anmelden kann.
 
+ **Nutzer zum Team  hinzufügen per Link:** Olga kann ein Turnierlink verschicken, sodass Helena sich dem Team "Sieger der Herzen" anschließen kann.
+
+ **Nutzer zum Team hinzufügen per QR Code:** Olga verschickt ein QR Code, damit der Nutzer Anton sich zum Team hinzufügen kann.
+
+ **Spielteilnehmer den Teams zuordnen:** Olga weist Helena das Team „Sieger der Herzen“ zu. 
+
  **Rollen zuweisen:** Olga kann bereits registrierte Teilnehmer (Sebastian, Anton und Helena) und möchte denen eine Rolle zuweisen. Olga weist Sebastian, 
  die Schiedsrichterrolle zu, Helena, die Teilnehmer/Nutzerrolle.
 
  **Als Spielteilnehmer teilnehmen:** Olga möchte an dem Spiel als Spieler teilnehmen und verweist sich zusätzlich die Rolle des Nutzers
 
  **Als Schiedsrichter teilnehmen:** Olga möchte an dem Turnier als Schiedsrichter teilnehmen und verweist sich selbst die Rolle des Schiedsrichters
-
- **Spielteilnehmer den Teams zuordnen:** Olga weist Helena das Team „Sieger der Herzen“ zu. 
 
  **Anzahl der Teams beschränken:** Olga beschränkt die Anzahl der Teams auf 10.
 
@@ -89,6 +93,8 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
  **Ergebnisse aktualisieren:** Olga aktualisiert die bisher eingetragenen Ergebnisse.
 
  **Turnier löschen:** Olga hat das Turnier beendet und löscht nach einer Woche das Turnier aus dem System.
+
+ **Team löschen:** Olga möchte gerne das Team "Sieger der Herzen" aus dem Turnier entfernen, in dem sie es löscht.
 
  **Gleiches Turnier nochmal erstellen:** Olga hat bisher schon 2 Turniere erstellt und möchte ein Turnier wieder verwenden, da es sich dabei, um die 
  gleiche Gruppen und Teilnehmer handelt.

@@ -29,6 +29,10 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 **Team erstellen:** Helena erstellt ein Team in dem sie und ihre Freunde Spielen können.
 
+**Teammitglieder einladen QR:** Helena erstellt ein QR-Code den sie mit ihren Freunden teilt.
+
+**Teammitglieder einladen Link:** Helena erstellt ein QR-Code den sie mit ihren Freunden teilt.
+
 **Turnier Übersicht:** Helena öffnet in der App die Turnierübersicht und schaut sich die Ergebnisse des letzten Spiels an.
 
 **Turnier Statistik:** Helena schaut sich am Ende des Turniers an wie hoch die Gewinnrate ihres Teams war. 

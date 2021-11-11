@@ -27,8 +27,6 @@ Anton ist der Entwickler des Turnierplaners. Er möchte Administrative Aufgaben 
 
 **Team beitreten QR:** Helena tritt per Einladungslink einem Team bei.
 
-**Team erstellen:** Helena erstellt ein Team in dem sie und ihre Freunde Spielen können.
-
 **Teammitglieder einladen QR:** Helena erstellt ein QR-Code den sie mit ihren Freunden teilt.
 
 **Teammitglieder einladen Link:** Helena erstellt ein QR-Code den sie mit ihren Freunden teilt.
